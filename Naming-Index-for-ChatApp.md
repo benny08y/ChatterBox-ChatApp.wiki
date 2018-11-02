@@ -12,6 +12,12 @@ XML: activity_main
 XML: fragment_chats
 * chat_contactName
 * chat_lastMsg
+* chat_contact_icon
+
+XML: fragment_landing_page
+* landingPage_recent_chats
+* landingPage_notifications
+* landingPage_weather
 
 XML: fragment_contacts
 * content
@@ -34,6 +40,11 @@ XML: fragment_register
 * fragRegister_firstName_editText
 * fragRegister_email_editText
 * fragRegister_registerButton
+* fragRegister_title
 
 XML: fragment_wait
 * progressBar
+
+XML: nav_header_home
+* header_title
+* header_subtitle

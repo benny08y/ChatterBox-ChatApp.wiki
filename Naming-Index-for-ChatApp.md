@@ -3,7 +3,7 @@ Hello everyone, please add your xml component IDs here for reference!
 Java: HomeActivity
 XML: activity_home
 * drawer_layout
-** nav_view
+* nav_view
 
 Java: MainActivity
 XML: activity_main
@@ -13,18 +13,9 @@ XML: fragment_chats
 * chat_contactName
 * chat_lastMsg
 
-XML: fragment_chats_list
-* 
-
 XML: fragment_contacts
 * content
 * item_number
-
-XML: fragment_contacts_list
-*
-
-XML: fragment_landing_page
-* 
 
 XML: fragment_login
 * register_button

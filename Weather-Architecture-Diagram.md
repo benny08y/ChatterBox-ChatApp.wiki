@@ -13,3 +13,9 @@ weather display fragment
    current weather fragment (default)
    24 hour fragment
    10 day fragment
+
+https://openweathermap.org/current
+https://openweathermap.org/forecast5#zip
+https://openweathermap.org/forecast16
+https://androstock.com/tutorials/create-a-weather-app-on-android-android-studio.html
+https://www.survivingwithandroid.com/2013/05/android-openweathermap-app-weather-app.html
